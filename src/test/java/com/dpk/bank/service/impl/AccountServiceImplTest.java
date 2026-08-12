@@ -75,12 +75,12 @@ class AccountServiceImplTest {
 
         assertEquals(
                 "Dipak",
-                result.get(0).getAccountHolderName()
+                result.getFirst().getAccountHolderName()
         );
 
         assertEquals(
                 5000,
-                result.get(0).getBalance()
+                result. getFirst().getBalance()
         );
 
 
